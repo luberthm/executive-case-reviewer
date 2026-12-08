@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "criteria": [
     {
       "id": "assignment_alignment",
@@ -7,7 +7,7 @@
         "en": "Assignment alignment",
         "es": "Alineación con la consigna"
       },
-      "weight": 15,
+      "weight": 25,
       "objective": "Evaluate relevance and coverage against the original assignment, independently of the quality of the achievement.",
       "anchors": {
         "0": "Does not address the assignment.",
@@ -61,7 +61,7 @@
         "en": "Strategic judgment",
         "es": "Criterio estratégico"
       },
-      "weight": 25,
+      "weight": 15,
       "objective": "Evaluate demonstrated decision-making in relation to objectives, constraints, trade-offs and broader strategic interests.",
       "anchors": {
         "0": "No decision or strategic consideration described.",

@@ -34,7 +34,7 @@ Use that interpreter for the helper commands, or activate the environment. The P
 
 ## Usage
 
-Invoke `$executive-case-reviewer` with the original assignment and original submission. Optionally provide role, audience, maximum characters/words, explicit requirements and essential designations, six weight overrides, or output language. Missing inputs or invalid configuration yield structured validation errors without follow-up questions.
+Invoke `$executive-case-reviewer` with the original general instructions, case question and submission. Provide the maximum character count; if none is supplied and a character limit is not explicitly waived, the skill assumes **600 characters**, including spaces and punctuation. The submission is expected to identify the **company and year** (or year range), unless explicitly instructed otherwise; omissions are reported as compliance failures without inventing values. An unequivocal contextual identification of the organization is sufficient unless a proper name is explicitly requested. Optionally provide role, audience, maximum words, other explicit requirements and essential designations, six weight overrides, or output language. A missing assignment or submission, or invalid configuration, yields a structured validation error without follow-up questions.
 
 Example request: “Use $executive-case-reviewer to evaluate the assignment and original submission in `examples/en/input.json`, with English output.” The example is synthetic; it is not a real recruitment case.
 
@@ -100,6 +100,6 @@ Qualitative behavior depends on the chosen model, host and settings. Automated m
 
 ## Version and license
 
-First release: **1.0.0**. The skill, runtime contract and rubric use version `1.0.0`. Future changes to anchors or weights require a new rubric version, integrity digest and validation; never modify them during an evaluation.
+Skill and rubric version: **1.1.0**, with default weights **25–25–15–15–10–10**. The JSON contract remains `1.0.0`. Saved published 1.0.0 contexts retain their original weights and results; a new preparation uses the current rubric. Changes to anchors or weights require a new rubric version, integrity digest and validation, never an in-evaluation modification.
 
 Licensed under [MIT](LICENSE).

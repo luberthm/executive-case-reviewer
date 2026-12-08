@@ -34,7 +34,7 @@ Utilice ese intérprete para los comandos auxiliares o active el entorno. El pro
 
 ## Uso
 
-Invoque `$executive-case-reviewer` con la consigna original y la respuesta original. Puede incluir puesto, audiencia, máximos de caracteres o palabras, requisitos explícitos y designaciones esenciales, seis ponderaciones alternativas o idioma de salida. Si faltan entradas o la configuración es inválida, se devuelve un error estructurado sin preguntas de seguimiento.
+Invoque `$executive-case-reviewer` con las instrucciones generales, la consigna y la respuesta originales. Indique el máximo de caracteres; si no se proporciona uno y no se excluye expresamente ese límite, el skill asume **600 caracteres**, incluidos espacios y puntuación. Se espera que la respuesta identifique **compañía y año** (o intervalo de años), salvo indicación explícita en contrario; si faltan, se señala el incumplimiento sin inventar los datos. Basta una identificación contextual inequívoca de la organización, salvo que se solicite expresamente su nombre propio. Puede incluir puesto, audiencia, máximo de palabras, otros requisitos explícitos y designaciones esenciales, seis ponderaciones alternativas o idioma de salida. Si falta la consigna o la respuesta, o la configuración es inválida, se devuelve un error estructurado sin preguntas de seguimiento.
 
 Ejemplo: «Use $executive-case-reviewer para evaluar la consigna y la respuesta original de `examples/es/input.json`, con salida en español». El caso es sintético; no procede de un proceso real de selección.
 
@@ -100,6 +100,6 @@ El comportamiento cualitativo depende del modelo, el agente y su configuración.
 
 ## Versión y licencia
 
-Primera versión: **1.0.0**. La habilidad, el contrato técnico y la rúbrica utilizan la versión `1.0.0`. Los cambios futuros en anclas o pesos requieren una nueva versión de rúbrica, huella de integridad y validación; nunca se modifican durante una evaluación.
+Versión del skill y la rúbrica: **1.1.0**, con pesos predeterminados **25–25–15–15–10–10**. El contrato JSON permanece en `1.0.0`. Los contextos publicados de 1.0.0 conservan sus pesos y resultados originales; una nueva preparación usa la rúbrica actual. Los cambios de anclas o pesos requieren nueva versión, huella de integridad y validación, nunca una modificación durante la evaluación.
 
 Licencia [MIT](LICENSE).

@@ -1,5 +1,7 @@
 # Ejemplos de uso / Usage examples
 
+Estos ejemplos conservan la rúbrica 1.0.0 y sus pesos originales; validarlos o renderizarlos no los migra a la rúbrica actual. Una nueva preparación usa los pesos actuales y no debe combinarse con sus contextos o borradores guardados.
+
 Estos casos sintéticos muestran los archivos de entrada y salida de Executive Case Study Reviewer. Empiece por [el caso en español](es/input.json) y [su informe](es/report.md). También hay un [caso en inglés](en/input.json) y [su informe](en/report.md).
 
 ## Qué contiene cada carpeta
@@ -22,10 +24,9 @@ Desde la raíz de la habilidad, complete la instalación indicada en el [README 
 .venv/bin/python scripts/reviewer.py render examples/es/context.json examples/es/assessment.json
 ```
 
-Para recorrer la preparación y el cálculo del ejemplo, estos comandos muestran el resultado en la terminal:
+Para reconstruir el cálculo original del ejemplo sin modificarlo:
 
 ```sh
-.venv/bin/python scripts/reviewer.py prepare examples/es/input.json --profile examples/es/profile.json
 .venv/bin/python scripts/reviewer.py finalize examples/es/context.json examples/es/draft.json
 ```
 

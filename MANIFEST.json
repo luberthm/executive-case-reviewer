@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "scope": "Runtime, documentation and authored synthetic examples",
   "files": [
     {
@@ -9,18 +9,18 @@
     },
     {
       "path": "SKILL.md",
-      "sha256": "c1c9216ab3b3116bdf78dacd091a50011f8cc66ca46e7f745b38f7e9be058a51",
-      "bytes": 8333
+      "sha256": "a5c6cc4d07ed91093fe65f5a6f5784dd3625e2678ab19cdabadd1645a4bb6193",
+      "bytes": 9197
     },
     {
       "path": "README.md",
-      "sha256": "c683485e1d20a550eaa31038dc54535fcc7ecb1fff4e1cb2a3bf27bbbe9f28ed",
-      "bytes": 8967
+      "sha256": "68b05cb560b8f85efefbb9eee73fe761aac829a52aa2e0b6ce63ef12757cdcda",
+      "bytes": 9640
     },
     {
       "path": "README.es.md",
-      "sha256": "1e8821aed52ad0512834f7279712b6a1cc705efa00619fb4c4a4f84ed9bf5cfd",
-      "bytes": 9694
+      "sha256": "853b6dd721810df82f9fa60d86e1e6811cada9211c53622290477e7a4fd825a2",
+      "bytes": 10352
     },
     {
       "path": "requirements.txt",
@@ -34,23 +34,23 @@
     },
     {
       "path": "references/rubric.json",
-      "sha256": "2fcb192e3f180d4496761e3f0d38b96978a568ca3eeff710e11ab461d3fc2267",
+      "sha256": "00f2cf60ab8be414fc6c4466fccf3dc0e66fcaa04be18cf60dd31ca34609f1e9",
       "bytes": 10560
     },
     {
       "path": "references/evaluation-rules.md",
-      "sha256": "8067fe8a3d47f270f0adb0917902562247ba1dbd17f1de27dcfb93f9b87b22ce",
-      "bytes": 10682
+      "sha256": "4b8b2179e5c07fcddd8564af4eec75f9beead1b250f54fcc82cf61a0f703d1e6",
+      "bytes": 10586
     },
     {
       "path": "references/anchor-decisions.md",
-      "sha256": "bce73e3ce41321579cde61b3b9ab642bb283188f27cc6e08556191780bc78ab3",
-      "bytes": 8064
+      "sha256": "9e767ebe643171142db30249e7b0c4942784b308215635128b868be437199c1b",
+      "bytes": 8941
     },
     {
       "path": "references/runtime-contract.md",
-      "sha256": "00d332304a62191ea328d0f68fdc7f3c86a2ee0eae1e38458f06331a25838956",
-      "bytes": 9725
+      "sha256": "a5716d57dea11696c3590aa99400d61050cddf693b2e4b4b6fa1523303eb943e",
+      "bytes": 11199
     },
     {
       "path": "schemas/contracts.schema.json",
@@ -59,8 +59,8 @@
     },
     {
       "path": "scripts/reviewer.py",
-      "sha256": "3d619dc3b76036b26a2b83fbfd783b24bd34540d7f47e9a1ff75c3d9e88b7312",
-      "bytes": 23631
+      "sha256": "44c19639710f0a4d957a5d071d1a56e1338eb7fdfd8ee2909aa02c0a0f40aa1a",
+      "bytes": 24719
     },
     {
       "path": "docs/portability.md",
@@ -69,8 +69,8 @@
     },
     {
       "path": "examples/README.md",
-      "sha256": "71145dc67e7f35407593fdd3eee8e133f498fd2de31fde8d2c888996f534f489",
-      "bytes": 2860
+      "sha256": "ddea3f5819aa317eaf63943587be92407060526535bbe6816d0c69bba30fbe48",
+      "bytes": 2953
     },
     {
       "path": "examples/en/input.json",

@@ -11,7 +11,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA_VERSION = '1.0.0'
-EXPECTED_RUBRIC_SHA256 = '2fcb192e3f180d4496761e3f0d38b96978a568ca3eeff710e11ab461d3fc2267'
+EXPECTED_RUBRIC_SHA256 = '00f2cf60ab8be414fc6c4466fccf3dc0e66fcaa04be18cf60dd31ca34609f1e9'
+LEGACY_RUBRIC_SHA256 = '2fcb192e3f180d4496761e3f0d38b96978a568ca3eeff710e11ab461d3fc2267'
 
 class ReviewError(ValueError):
     def __init__(self, code, message, path=''):
@@ -62,11 +63,27 @@ def digest(value):
     return hashlib.sha256(canonical(value).encode('utf-8')).hexdigest()
 
 
-def rubric():
+def rubric(version=None):
     raw = (ROOT / 'references/rubric.json').read_bytes()
     require(hashlib.sha256(raw).hexdigest() == EXPECTED_RUBRIC_SHA256,
             'rubric_integrity', 'Canonical rubric differs from the approved release.')
-    return json.loads(raw)
+    source = json.loads(raw)
+    if version is None or version == source['version']:
+        return source
+    require(version == '1.0.0', 'rubric_version', 'Unsupported rubric version; use its frozen runtime.')
+    # Replay the published 1.0.0 contexts without duplicating unchanged anchors.
+    # The pinned byte digest rejects compatibility if any other rubric content changes.
+    source['version'] = '1.0.0'
+    for criterion in source['criteria']:
+        if criterion['id'] == 'assignment_alignment': criterion['weight'] = 15
+        elif criterion['id'] == 'strategic_judgment': criterion['weight'] = 25
+    require(rubric_digest(source) == LEGACY_RUBRIC_SHA256,
+            'rubric_integrity', 'Historical rubric reconstruction differs from the approved release.')
+    return source
+
+
+def rubric_digest(source):
+    return hashlib.sha256((json.dumps(source, ensure_ascii=False, indent=2) + '\n').encode('utf-8')).hexdigest()
 
 
 def counts(text):
@@ -95,7 +112,7 @@ def score_ratings(weights, ratings):
     return values, total, interpret(total)
 
 
-def prepare(request, profile=None):
+def prepare(request, profile=None, *, rubric_version=None):
     validate_schema('input', request)
     profile = copy.deepcopy(profile if profile is not None else {'requirements': []})
     validate_schema('profile', profile)
@@ -106,7 +123,7 @@ def prepare(request, profile=None):
     for name in ('max_characters', 'max_words'):
         if name in config:
             require(type(config[name]) is int, 'invalid_limit', 'Limits must be nonnegative integers.', '/configuration/' + name)
-    source = rubric()
+    source = rubric(rubric_version)
     weights = copy.deepcopy(config.get('weights', {c['id']: c['weight'] for c in source['criteria']}))
     score_ratings(weights, {c['id']: 0 for c in source['criteria']})
     requirements = []
@@ -127,7 +144,7 @@ def prepare(request, profile=None):
     ids = [r['id'] for r in requirements]
     require(len(ids) == len(set(ids)), 'duplicate_requirement', 'Requirement IDs must be unique across configuration and extraction.')
     context = dict(status='prepared', schema_version=SCHEMA_VERSION, rubric_version=source['version'],
-                   rubric_sha256=EXPECTED_RUBRIC_SHA256, input=copy.deepcopy(request), profile=profile,
+                   rubric_sha256=rubric_digest(source), input=copy.deepcopy(request), profile=profile,
                    weights=weights, requirements=requirements, counts=counts(request['submission']))
     context['context_id'] = digest(context)
     validate_schema('context', context)
@@ -136,7 +153,7 @@ def prepare(request, profile=None):
 
 def verified_context(context):
     validate_schema('context', context)
-    expected = prepare(context['input'], context['profile'])
+    expected = prepare(context['input'], context['profile'], rubric_version=context['rubric_version'])
     require(context == expected, 'context_changed', 'Prepared context is inconsistent; restart evaluation from original inputs.')
     return expected
 

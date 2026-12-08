@@ -12,6 +12,14 @@ Input:
 {"assignment":"Describe an initiative and its achieved outcome.","submission":"Original text here.","configuration":{"output_language":"en","max_words":100}}
 ```
 
+### Materializing parameters
+
+Apply the [parameters, defaults and methodology](evaluation-rules.md#parameters-defaults-and-methodology) before `prepare`. Preserve original assignment and submission text; include general instructions alongside the case question or encode their explicit requirements in configuration without duplication. The agent resolves semantic defaults; the helper only validates supplied data.
+
+Set `configuration.max_characters` to the effective character maximum unless it already occurs as a configured count requirement or extracted profile requirement. For company/year not already required or explicitly waived, add semantic configuration requirements with IDs `default_company` and `default_year`, localized descriptions, `essential: false`, `kind: "semantic"` and `limit: null`. Choose a distinct ID if one is occupied for another purpose. Never invent an assignment quotation for a default. Direct CLI callers must materialize the effective configuration themselves.
+
+New `prepare` calls use rubric 1.1.0. Saved 1.0.0 contexts retain their original weights, requirements, fingerprint and rubric digest when validated or rendered; no defaults are injected and no historical scores are migrated. The helper reconstructs only the known published 1.0.0 rubric under its pinned digest, with unchanged anchors and bands. Other historical versions require their own frozen runtime. The JSON contract remains 1.0.0 because file shapes are unchanged.
+
 Optional configuration: `target_role`, `intended_audience`, `max_characters`, `max_words`, `requirements`, `weights`, `output_language` (`en` or `es`). Weight overrides must supply all six criterion IDs, finite nonnegative weights summing exactly to 100; zero weights are permitted. Six ratings are still required. Assignment and submission must contain non-whitespace text. All limits are inclusive maxima.
 
 Configuration requirements and extracted profile requirements have `id`, `description`, `essential`, `kind`, and `limit`. IDs use lowercase ASCII letters, digits and underscores, starting with a letter. `kind` is `semantic`, `characters`, or `words`; `limit` is null for semantic requirements and a nonnegative integer for count requirements. Profile requirements additionally include `source_quote`, an exact substring of the assignment. Absence of requirements is an empty array, not a license to invent some.
