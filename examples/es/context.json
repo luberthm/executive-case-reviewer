@@ -1,0 +1,134 @@
+{
+  "status": "prepared",
+  "schema_version": "1.0.0",
+  "rubric_version": "1.0.0",
+  "rubric_sha256": "2fcb192e3f180d4496761e3f0d38b96978a568ca3eeff710e11ab461d3fc2267",
+  "input": {
+    "assignment": "Describa una iniciativa, su contribución, el razonamiento de la decisión, la ejecución y el resultado logrado. Esencial: identifique su contribución. Máximo 150 palabras.",
+    "submission": "Coordiné a los responsables de servicio y finanzas para reducir los retrasos de facturación sin interrumpir los pagos. Elegimos un cambio gradual del proceso en lugar de reemplazar toda la plataforma para proteger la continuidad de los pagos dentro de un plazo de seis semanas. Asumí la decisión del despliegue y acordé puntos de control con ambos equipos. Mapeamos los traspasos, probamos una cola y ampliamos solo después de superar la conciliación. Las facturas atrasadas bajaron del 18% al 6% durante el trimestre siguiente, liberando capital de trabajo y manteniendo los pagos puntuales a proveedores.",
+    "configuration": {
+      "output_language": "es"
+    }
+  },
+  "profile": {
+    "requirements": [
+      {
+        "id": "contribution",
+        "description": "Identifique su contribución",
+        "essential": true,
+        "kind": "semantic",
+        "limit": null,
+        "source_quote": "identifique su contribución"
+      },
+      {
+        "id": "length",
+        "description": "Máximo 150 palabras",
+        "essential": false,
+        "kind": "words",
+        "limit": 150,
+        "source_quote": "Máximo 150 palabras"
+      },
+      {
+        "id": "initiative",
+        "description": "una iniciativa",
+        "essential": false,
+        "kind": "semantic",
+        "limit": null,
+        "source_quote": "una iniciativa"
+      },
+      {
+        "id": "rationale",
+        "description": "el razonamiento de la decisión",
+        "essential": false,
+        "kind": "semantic",
+        "limit": null,
+        "source_quote": "el razonamiento de la decisión"
+      },
+      {
+        "id": "execution",
+        "description": "la ejecución",
+        "essential": false,
+        "kind": "semantic",
+        "limit": null,
+        "source_quote": "la ejecución"
+      },
+      {
+        "id": "outcome",
+        "description": "el resultado logrado",
+        "essential": false,
+        "kind": "semantic",
+        "limit": null,
+        "source_quote": "el resultado logrado"
+      }
+    ]
+  },
+  "weights": {
+    "assignment_alignment": 15,
+    "impact": 25,
+    "ownership": 15,
+    "strategic_judgment": 25,
+    "execution": 10,
+    "communication": 10
+  },
+  "requirements": [
+    {
+      "id": "contribution",
+      "description": "Identifique su contribución",
+      "essential": true,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "identifique su contribución",
+      "source": "assignment"
+    },
+    {
+      "id": "length",
+      "description": "Máximo 150 palabras",
+      "essential": false,
+      "kind": "words",
+      "limit": 150,
+      "source_quote": "Máximo 150 palabras",
+      "source": "assignment"
+    },
+    {
+      "id": "initiative",
+      "description": "una iniciativa",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "una iniciativa",
+      "source": "assignment"
+    },
+    {
+      "id": "rationale",
+      "description": "el razonamiento de la decisión",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "el razonamiento de la decisión",
+      "source": "assignment"
+    },
+    {
+      "id": "execution",
+      "description": "la ejecución",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "la ejecución",
+      "source": "assignment"
+    },
+    {
+      "id": "outcome",
+      "description": "el resultado logrado",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "el resultado logrado",
+      "source": "assignment"
+    }
+  ],
+  "counts": {
+    "characters": 606,
+    "words": 95
+  },
+  "context_id": "ae7ed5f064f80c3c6b41cfc4da69ba9959b88d8564848941828811f7438ef340"
+}

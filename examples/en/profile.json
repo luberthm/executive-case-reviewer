@@ -1,0 +1,52 @@
+{
+  "requirements": [
+    {
+      "id": "contribution",
+      "description": "Identify your contribution",
+      "essential": true,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "identify your contribution"
+    },
+    {
+      "id": "length",
+      "description": "Maximum 150 words",
+      "essential": false,
+      "kind": "words",
+      "limit": 150,
+      "source_quote": "Maximum 150 words"
+    },
+    {
+      "id": "initiative",
+      "description": "an initiative",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "an initiative"
+    },
+    {
+      "id": "rationale",
+      "description": "the decision rationale",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "the decision rationale"
+    },
+    {
+      "id": "execution",
+      "description": "execution",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "execution"
+    },
+    {
+      "id": "outcome",
+      "description": "achieved outcome",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "achieved outcome"
+    }
+  ]
+}

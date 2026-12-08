@@ -1,0 +1,136 @@
+{
+  "version": "1.0.0",
+  "scope": "Runtime, documentation and authored synthetic examples",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "90a6d43c204ec83db36e7f441ec0e7ee35caa13db83b7071173064109c681146",
+      "bytes": 1099
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "c1c9216ab3b3116bdf78dacd091a50011f8cc66ca46e7f745b38f7e9be058a51",
+      "bytes": 8333
+    },
+    {
+      "path": "README.md",
+      "sha256": "c683485e1d20a550eaa31038dc54535fcc7ecb1fff4e1cb2a3bf27bbbe9f28ed",
+      "bytes": 8967
+    },
+    {
+      "path": "README.es.md",
+      "sha256": "1e8821aed52ad0512834f7279712b6a1cc705efa00619fb4c4a4f84ed9bf5cfd",
+      "bytes": 9694
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "4046ca1e3a64f4ea791fb4fb3d8566242086ff1c8e2431e2c349e1052ffc6ba0",
+      "bytes": 20
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "8d2d0f1290a7bf1622985b4ba645d81aaffd0c7c01bd77b0be75d4d994c1e3ce",
+      "bytes": 232
+    },
+    {
+      "path": "references/rubric.json",
+      "sha256": "2fcb192e3f180d4496761e3f0d38b96978a568ca3eeff710e11ab461d3fc2267",
+      "bytes": 10560
+    },
+    {
+      "path": "references/evaluation-rules.md",
+      "sha256": "8067fe8a3d47f270f0adb0917902562247ba1dbd17f1de27dcfb93f9b87b22ce",
+      "bytes": 10682
+    },
+    {
+      "path": "references/anchor-decisions.md",
+      "sha256": "bce73e3ce41321579cde61b3b9ab642bb283188f27cc6e08556191780bc78ab3",
+      "bytes": 8064
+    },
+    {
+      "path": "references/runtime-contract.md",
+      "sha256": "00d332304a62191ea328d0f68fdc7f3c86a2ee0eae1e38458f06331a25838956",
+      "bytes": 9725
+    },
+    {
+      "path": "schemas/contracts.schema.json",
+      "sha256": "31f6253c74e40f287286be7a8f30df0754ed467b339b069733864050c13d6a61",
+      "bytes": 27625
+    },
+    {
+      "path": "scripts/reviewer.py",
+      "sha256": "3d619dc3b76036b26a2b83fbfd783b24bd34540d7f47e9a1ff75c3d9e88b7312",
+      "bytes": 23631
+    },
+    {
+      "path": "docs/portability.md",
+      "sha256": "03b51845a862e5bfeef6ebb803b2a10c905152d8338115166e544e3bd89e6099",
+      "bytes": 4359
+    },
+    {
+      "path": "examples/README.md",
+      "sha256": "71145dc67e7f35407593fdd3eee8e133f498fd2de31fde8d2c888996f534f489",
+      "bytes": 2860
+    },
+    {
+      "path": "examples/en/input.json",
+      "sha256": "fb89844af77bec8f33147778b47687dc03803b5502e3c9f6933ce5c981d12dd2",
+      "bytes": 749
+    },
+    {
+      "path": "examples/en/profile.json",
+      "sha256": "5138edf351aa4675cde3cf578793458518ef0d957fa8856de5e72eb0c304524e",
+      "bytes": 1193
+    },
+    {
+      "path": "examples/en/context.json",
+      "sha256": "cf26a158d4149591f3e27031397290f588d3d39bec76e703578147df08ca8647",
+      "bytes": 3932
+    },
+    {
+      "path": "examples/en/draft.json",
+      "sha256": "65095b54b6b09261a5718b53a32dcd122530054770efb347395dca305c8e9404",
+      "bytes": 7241
+    },
+    {
+      "path": "examples/en/assessment.json",
+      "sha256": "c6e42397cb8f1410c703faae5648782c823e55a870415770854bb17b84b63d23",
+      "bytes": 10136
+    },
+    {
+      "path": "examples/en/report.md",
+      "sha256": "ce791675cb78e4990239a0ea861052e2dd9ece7bb7c124545ebd21c9bb642c8a",
+      "bytes": 3808
+    },
+    {
+      "path": "examples/es/input.json",
+      "sha256": "4041bc27f09b512d416a6162842dcbe1e4fd383897bd5f565e66bd55b8cc9e83",
+      "bytes": 885
+    },
+    {
+      "path": "examples/es/profile.json",
+      "sha256": "ac4056cb95dbe7540537d8e4f767740db26790dd21a957494f604493521ffc50",
+      "bytes": 1239
+    },
+    {
+      "path": "examples/es/context.json",
+      "sha256": "987e9945887677352edcdb8ac5196968799fa4e1c4f417e7d630f9427619558e",
+      "bytes": 4160
+    },
+    {
+      "path": "examples/es/draft.json",
+      "sha256": "badc306f319f2ac824efc35e7716d34a4a27b6095ec24f79555e55a44a6748cf",
+      "bytes": 8289
+    },
+    {
+      "path": "examples/es/assessment.json",
+      "sha256": "01d9d35b2476bd3a3acb94c4b48c288d6a74da306262899f843bfbb3d903e98b",
+      "bytes": 11208
+    },
+    {
+      "path": "examples/es/report.md",
+      "sha256": "6b2e556bf63fc7ea9b13b6a7439853fc5f55c22f1a999da8da52bfcb16380c69",
+      "bytes": 4267
+    }
+  ]
+}

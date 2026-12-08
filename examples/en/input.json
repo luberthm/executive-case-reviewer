@@ -1,0 +1,7 @@
+{
+  "assignment": "Describe an initiative, your contribution, the decision rationale, execution and achieved outcome. Essential: identify your contribution. Maximum 150 words.",
+  "submission": "I coordinated service and finance leads to reduce invoice delays without interrupting payments. We chose a staged process change over a full platform replacement to protect payment continuity within a six-week window. I owned the rollout decision and agreed checkpoints with both teams. We mapped handoffs, tested one queue and expanded only after reconciliation passed. Late invoices fell from 18% to 6% over the next quarter, freeing working capital while maintaining on-time supplier payments.",
+  "configuration": {
+    "output_language": "en"
+  }
+}

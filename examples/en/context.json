@@ -1,0 +1,134 @@
+{
+  "status": "prepared",
+  "schema_version": "1.0.0",
+  "rubric_version": "1.0.0",
+  "rubric_sha256": "2fcb192e3f180d4496761e3f0d38b96978a568ca3eeff710e11ab461d3fc2267",
+  "input": {
+    "assignment": "Describe an initiative, your contribution, the decision rationale, execution and achieved outcome. Essential: identify your contribution. Maximum 150 words.",
+    "submission": "I coordinated service and finance leads to reduce invoice delays without interrupting payments. We chose a staged process change over a full platform replacement to protect payment continuity within a six-week window. I owned the rollout decision and agreed checkpoints with both teams. We mapped handoffs, tested one queue and expanded only after reconciliation passed. Late invoices fell from 18% to 6% over the next quarter, freeing working capital while maintaining on-time supplier payments.",
+    "configuration": {
+      "output_language": "en"
+    }
+  },
+  "profile": {
+    "requirements": [
+      {
+        "id": "contribution",
+        "description": "Identify your contribution",
+        "essential": true,
+        "kind": "semantic",
+        "limit": null,
+        "source_quote": "identify your contribution"
+      },
+      {
+        "id": "length",
+        "description": "Maximum 150 words",
+        "essential": false,
+        "kind": "words",
+        "limit": 150,
+        "source_quote": "Maximum 150 words"
+      },
+      {
+        "id": "initiative",
+        "description": "an initiative",
+        "essential": false,
+        "kind": "semantic",
+        "limit": null,
+        "source_quote": "an initiative"
+      },
+      {
+        "id": "rationale",
+        "description": "the decision rationale",
+        "essential": false,
+        "kind": "semantic",
+        "limit": null,
+        "source_quote": "the decision rationale"
+      },
+      {
+        "id": "execution",
+        "description": "execution",
+        "essential": false,
+        "kind": "semantic",
+        "limit": null,
+        "source_quote": "execution"
+      },
+      {
+        "id": "outcome",
+        "description": "achieved outcome",
+        "essential": false,
+        "kind": "semantic",
+        "limit": null,
+        "source_quote": "achieved outcome"
+      }
+    ]
+  },
+  "weights": {
+    "assignment_alignment": 15,
+    "impact": 25,
+    "ownership": 15,
+    "strategic_judgment": 25,
+    "execution": 10,
+    "communication": 10
+  },
+  "requirements": [
+    {
+      "id": "contribution",
+      "description": "Identify your contribution",
+      "essential": true,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "identify your contribution",
+      "source": "assignment"
+    },
+    {
+      "id": "length",
+      "description": "Maximum 150 words",
+      "essential": false,
+      "kind": "words",
+      "limit": 150,
+      "source_quote": "Maximum 150 words",
+      "source": "assignment"
+    },
+    {
+      "id": "initiative",
+      "description": "an initiative",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "an initiative",
+      "source": "assignment"
+    },
+    {
+      "id": "rationale",
+      "description": "the decision rationale",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "the decision rationale",
+      "source": "assignment"
+    },
+    {
+      "id": "execution",
+      "description": "execution",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "execution",
+      "source": "assignment"
+    },
+    {
+      "id": "outcome",
+      "description": "achieved outcome",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "achieved outcome",
+      "source": "assignment"
+    }
+  ],
+  "counts": {
+    "characters": 496,
+    "words": 74
+  },
+  "context_id": "25e967121536c1c66f90265091755f109adc874ab6eefb12a2fc3ba39be176a0"
+}

@@ -1,0 +1,163 @@
+{
+  "version": "1.0.0",
+  "criteria": [
+    {
+      "id": "assignment_alignment",
+      "label": {
+        "en": "Assignment alignment",
+        "es": "Alineación con la consigna"
+      },
+      "weight": 15,
+      "objective": "Evaluate relevance and coverage against the original assignment, independently of the quality of the achievement.",
+      "anchors": {
+        "0": "Does not address the assignment.",
+        "1": "Addresses the general topic but not the specific requirements.",
+        "2": "Addresses some requirements but omits material elements.",
+        "3": "Addresses all essential requirements, although some are only partially developed.",
+        "4": "Directly and explicitly addresses every requirement.",
+        "5": "Fully addresses every requirement and establishes a coherent relationship between them."
+      },
+      "rules": "- Missing any essential assignment requirement caps this criterion at 2/5.\n- Do not introduce requirements beyond the assignment profile.\n- Do not reward irrelevant additional information.\n- Evaluate whether required evidence is communicated, independently of its magnitude or quality.\n- A modest outcome may fully satisfy an assignment requirement while receiving a lower impact score.\n- Avoid duplicating penalties belonging to other dimensions."
+    },
+    {
+      "id": "impact",
+      "label": {
+        "en": "Impact and measurable outcomes",
+        "es": "Impacto y resultados medibles"
+      },
+      "weight": 25,
+      "objective": "Evaluate the specificity, significance and relevance of communicated results.",
+      "anchors": {
+        "0": "No outcome described.",
+        "1": "Generic claim of positive results.",
+        "2": "Specific outcome or projected benefit with limited context or significance.",
+        "3": "Concrete, measurable and relevant achieved outcome.",
+        "4": "Contextualized, measurable outcome demonstrating material improvement or value.",
+        "5": "Contextualized, measurable outcome demonstrating significant strategic or business value."
+      },
+      "rules": "- Accept stated facts and metrics without requiring independent proof.\n- Assess the strength of the claim, not the truth of the claim.\n- Distinguish achieved outcomes from anticipated benefits.\n- Purely projected benefits do not establish achieved outcomes.\n- Evaluate relevance over absolute magnitude.\n- Evaluate quality over quantity of metrics.\n- A single meaningful, contextualized metric can earn the maximum score.\n- Distinguish outputs from outcomes.\n- Evaluate the communicated relationship between the initiative and its results.\n- Do not automatically favor production deployments over pilots.\n- Do not require explanations of measurement methodologies unless explicitly requested.\n- Employer reputation, customer prestige, company size and portfolio value do not independently establish impact.\n- Do not investigate the candidate's honesty or speculate about fabrication."
+    },
+    {
+      "id": "ownership",
+      "label": {
+        "en": "Ownership and accountability",
+        "es": "Responsabilidad y contribución"
+      },
+      "weight": 15,
+      "objective": "Evaluate the candidate's demonstrated contribution, responsibility and accountability.",
+      "anchors": {
+        "0": "No personal involvement established.",
+        "1": "Claims involvement without identifying a contribution.",
+        "2": "Identifies a specific contribution but leaves responsibility or authority unclear.",
+        "3": "Clearly establishes personal responsibility for a meaningful part of the initiative.",
+        "4": "Demonstrates leadership ownership over significant decisions, execution or outcomes.",
+        "5": "Demonstrates clear accountability for a consequential initiative, including orchestration of stakeholders, teams or organizational resources."
+      },
+      "rules": "- Formal authority and influence-based leadership are equally valid.\n- Direct reports and budget ownership are not mandatory unless explicitly required.\n- Delegating execution does not diminish ownership.\n- Job titles establish context, not accountability.\n- First-person narration does not automatically establish stronger ownership.\n- Collective narration does not automatically establish weaker ownership.\n- Initiative complexity alone does not establish personal contribution.\n\nRecognize three equally legitimate paths to contribution:\n\n- Build for others: Enable other teams, customers or organizations to succeed.\n- Build on the work of others: Extend existing contributions and capabilities to generate additional value.\n- Build with others: Drive collective outcomes through collaboration and orchestration.\n\nNone carries an inherent scoring advantage.\n\nEvaluate demonstrated contribution and accountability rather than organizational power or individual visibility."
+    },
+    {
+      "id": "strategic_judgment",
+      "label": {
+        "en": "Strategic judgment",
+        "es": "Criterio estratégico"
+      },
+      "weight": 25,
+      "objective": "Evaluate demonstrated decision-making in relation to objectives, constraints, trade-offs and broader strategic interests.",
+      "anchors": {
+        "0": "No decision or strategic consideration described.",
+        "1": "States a decision without explaining its purpose or rationale.",
+        "2": "Connects a decision to an identifiable objective.",
+        "3": "Demonstrates a reasoned decision addressing a meaningful business, organizational or technical constraint.",
+        "4": "Demonstrates deliberate prioritization or resolution of competing objectives and trade-offs.",
+        "5": "Demonstrates judgment that balances consequential competing objectives while advancing broader strategic interests."
+      },
+      "rules": "- Accept explicit and clearly embedded strategic reasoning equally.\n- Do not require formal enumeration of alternatives.\n- Do not require named decision-making frameworks.\n- Do not require formal descriptions of risk matrices or governance bodies.\n- Recognize trade-offs communicated through the relationship between stated objectives and actions.\n- Do not infer unstated rationale.\n- Successful outcomes do not automatically establish sound strategic judgment.\n- Unfavorable outcomes do not automatically establish poor strategic judgment.\n- Keep decision rationale distinct from ownership, execution and impact."
+    },
+    {
+      "id": "execution",
+      "label": {
+        "en": "Execution credibility",
+        "es": "Credibilidad de la ejecución"
+      },
+      "weight": 10,
+      "objective": "Evaluate the coherence and fitness for purpose of the approach used to translate decisions into action.",
+      "anchors": {
+        "0": "No execution approach described.",
+        "1": "States that an initiative was implemented without describing how.",
+        "2": "Identifies specific execution activities but establishes limited connection to the objective.",
+        "3": "Describes a coherent execution approach appropriate to the objective.",
+        "4": "Demonstrates an execution approach that addresses material dependencies, constraints or risks.",
+        "5": "Demonstrates an integrated execution approach that effectively addresses consequential implementation challenges."
+      },
+      "rules": "- Prioritize fitness for purpose over technical sophistication.\n- Do not favor specific technologies, vendors or architectural patterns.\n- Do not reward complexity or jargon independently.\n- Simple, effective approaches may earn the maximum score.\n- Technical, operational and organizational execution are equally legitimate.\n- Governance, stakeholder coordination, process redesign and change management are valid execution evidence.\n- Do not require implementation details beyond what is appropriate for the assignment.\n- Do not introduce hypothetical implementation risks unrelated to the submission."
+    },
+    {
+      "id": "communication",
+      "label": {
+        "en": "Communication effectiveness",
+        "es": "Eficacia de la comunicación"
+      },
+      "weight": 10,
+      "objective": "Evaluate the efficiency and accuracy of information transfer through clarity, precision and synthesis.",
+      "anchors": {
+        "0": "Meaning cannot be extracted.",
+        "1": "Meaning requires substantial interpretation.",
+        "2": "Meaning is recoverable but requires rereading or resolving ambiguities.",
+        "3": "Meaning is clear on first reading.",
+        "4": "Meaning is clear, precise and logically connected.",
+        "5": "Complex information is synthesized without unnecessary reader effort or loss of meaning."
+      },
+      "rules": "- Do not reward assignment coverage independently.\n- Do not reward brevity, character utilization or stylistic sophistication independently.\n- Do not require adherence to storytelling frameworks.\n- Accept appropriate technical terminology and abbreviations.\n- Accept compressed or fragmented sentence structures when clarity is maintained.\n- Do not penalize minor grammatical imperfections that do not affect comprehension.\n- Do not use readability formulas or character-to-information ratios.\n- Remain neutral regarding personal writing style.\n- Remain neutral regarding individual versus collective narration.\n- Distinguish missing substance from poorly communicated substance.\n\nA missing metric is primarily an impact or assignment alignment issue. A metric that is present but expressed ambiguously can legitimately affect communication effectiveness.\n\nCharacter-limit compliance, assignment coverage and communication effectiveness are distinct constructs."
+    }
+  ],
+  "bands": [
+    {
+      "minimum": 0,
+      "id": "absent",
+      "label": {
+        "en": "Absent or negligible",
+        "es": "Ausente o insignificante"
+      }
+    },
+    {
+      "minimum": 10,
+      "id": "asserted",
+      "label": {
+        "en": "Asserted",
+        "es": "Afirmado"
+      }
+    },
+    {
+      "minimum": 30,
+      "id": "partial",
+      "label": {
+        "en": "Partial",
+        "es": "Parcial"
+      }
+    },
+    {
+      "minimum": 50,
+      "id": "sufficient",
+      "label": {
+        "en": "Sufficient",
+        "es": "Suficiente"
+      }
+    },
+    {
+      "minimum": 70,
+      "id": "strong",
+      "label": {
+        "en": "Strong",
+        "es": "Sólido"
+      }
+    },
+    {
+      "minimum": 90,
+      "id": "exceptional",
+      "label": {
+        "en": "Exceptional",
+        "es": "Excepcional"
+      }
+    }
+  ]
+}

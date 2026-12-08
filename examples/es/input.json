@@ -1,0 +1,7 @@
+{
+  "assignment": "Describa una iniciativa, su contribución, el razonamiento de la decisión, la ejecución y el resultado logrado. Esencial: identifique su contribución. Máximo 150 palabras.",
+  "submission": "Coordiné a los responsables de servicio y finanzas para reducir los retrasos de facturación sin interrumpir los pagos. Elegimos un cambio gradual del proceso en lugar de reemplazar toda la plataforma para proteger la continuidad de los pagos dentro de un plazo de seis semanas. Asumí la decisión del despliegue y acordé puntos de control con ambos equipos. Mapeamos los traspasos, probamos una cola y ampliamos solo después de superar la conciliación. Las facturas atrasadas bajaron del 18% al 6% durante el trimestre siguiente, liberando capital de trabajo y manteniendo los pagos puntuales a proveedores.",
+  "configuration": {
+    "output_language": "es"
+  }
+}

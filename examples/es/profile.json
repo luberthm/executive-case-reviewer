@@ -1,0 +1,52 @@
+{
+  "requirements": [
+    {
+      "id": "contribution",
+      "description": "Identifique su contribución",
+      "essential": true,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "identifique su contribución"
+    },
+    {
+      "id": "length",
+      "description": "Máximo 150 palabras",
+      "essential": false,
+      "kind": "words",
+      "limit": 150,
+      "source_quote": "Máximo 150 palabras"
+    },
+    {
+      "id": "initiative",
+      "description": "una iniciativa",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "una iniciativa"
+    },
+    {
+      "id": "rationale",
+      "description": "el razonamiento de la decisión",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "el razonamiento de la decisión"
+    },
+    {
+      "id": "execution",
+      "description": "la ejecución",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "la ejecución"
+    },
+    {
+      "id": "outcome",
+      "description": "el resultado logrado",
+      "essential": false,
+      "kind": "semantic",
+      "limit": null,
+      "source_quote": "el resultado logrado"
+    }
+  ]
+}

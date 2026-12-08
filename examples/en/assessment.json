@@ -1,0 +1,206 @@
+{
+  "status": "ok",
+  "schema_version": "1.0.0",
+  "context_id": "25e967121536c1c66f90265091755f109adc874ab6eefb12a2fc3ba39be176a0",
+  "language": "en",
+  "language_basis": {
+    "submission": "en",
+    "assignment": "en"
+  },
+  "A": {
+    "status": "pass",
+    "counts": {
+      "characters": 496,
+      "words": 74
+    },
+    "requirements": [
+      {
+        "id": "contribution",
+        "status": "pass",
+        "justification": "The submission explicitly identifies personal coordination and decision ownership.",
+        "evidence": [
+          "I coordinated service and finance leads to reduce invoice delays without interrupting payments. We chose a staged process change over a full platform replacement to protect payment continuity within a six-week window. I owned the rollout decision and agreed checkpoints with both teams. We mapped handoffs, tested one queue and expanded only after reconciliation passed. Late invoices fell from 18% to 6% over the next quarter, freeing working capital while maintaining on-time supplier payments."
+        ],
+        "finding_id": "compliance.contribution",
+        "description": "Identify your contribution",
+        "essential": true,
+        "method": "model_assisted",
+        "actual": null,
+        "limit": null
+      },
+      {
+        "id": "length",
+        "status": "pass",
+        "justification": "Observed count must be at or below the limit.",
+        "evidence": [],
+        "finding_id": "compliance.length",
+        "description": "Maximum 150 words",
+        "essential": false,
+        "method": "deterministic",
+        "actual": 74,
+        "limit": 150
+      },
+      {
+        "id": "initiative",
+        "status": "pass",
+        "justification": "The requested element is communicated in the quoted response.",
+        "evidence": [
+          "I coordinated service and finance leads to reduce invoice delays without interrupting payments. We chose a staged process change over a full platform replacement to protect payment continuity within a six-week window. I owned the rollout decision and agreed checkpoints with both teams. We mapped handoffs, tested one queue and expanded only after reconciliation passed. Late invoices fell from 18% to 6% over the next quarter, freeing working capital while maintaining on-time supplier payments."
+        ],
+        "finding_id": "compliance.initiative",
+        "description": "an initiative",
+        "essential": false,
+        "method": "model_assisted",
+        "actual": null,
+        "limit": null
+      },
+      {
+        "id": "rationale",
+        "status": "pass",
+        "justification": "The requested element is communicated in the quoted response.",
+        "evidence": [
+          "I coordinated service and finance leads to reduce invoice delays without interrupting payments. We chose a staged process change over a full platform replacement to protect payment continuity within a six-week window. I owned the rollout decision and agreed checkpoints with both teams. We mapped handoffs, tested one queue and expanded only after reconciliation passed. Late invoices fell from 18% to 6% over the next quarter, freeing working capital while maintaining on-time supplier payments."
+        ],
+        "finding_id": "compliance.rationale",
+        "description": "the decision rationale",
+        "essential": false,
+        "method": "model_assisted",
+        "actual": null,
+        "limit": null
+      },
+      {
+        "id": "execution",
+        "status": "pass",
+        "justification": "The requested element is communicated in the quoted response.",
+        "evidence": [
+          "I coordinated service and finance leads to reduce invoice delays without interrupting payments. We chose a staged process change over a full platform replacement to protect payment continuity within a six-week window. I owned the rollout decision and agreed checkpoints with both teams. We mapped handoffs, tested one queue and expanded only after reconciliation passed. Late invoices fell from 18% to 6% over the next quarter, freeing working capital while maintaining on-time supplier payments."
+        ],
+        "finding_id": "compliance.execution",
+        "description": "execution",
+        "essential": false,
+        "method": "model_assisted",
+        "actual": null,
+        "limit": null
+      },
+      {
+        "id": "outcome",
+        "status": "pass",
+        "justification": "The requested element is communicated in the quoted response.",
+        "evidence": [
+          "I coordinated service and finance leads to reduce invoice delays without interrupting payments. We chose a staged process change over a full platform replacement to protect payment continuity within a six-week window. I owned the rollout decision and agreed checkpoints with both teams. We mapped handoffs, tested one queue and expanded only after reconciliation passed. Late invoices fell from 18% to 6% over the next quarter, freeing working capital while maintaining on-time supplier payments."
+        ],
+        "finding_id": "compliance.outcome",
+        "description": "achieved outcome",
+        "essential": false,
+        "method": "model_assisted",
+        "actual": null,
+        "limit": null
+      }
+    ],
+    "missing_requirements": []
+  },
+  "B": {
+    "rubric_version": "1.0.0",
+    "rubric_sha256": "2fcb192e3f180d4496761e3f0d38b96978a568ca3eeff710e11ab461d3fc2267",
+    "overall_score": 93,
+    "interpretation": "exceptional",
+    "criteria": [
+      {
+        "id": "assignment_alignment",
+        "rating": 5,
+        "justification": "The response covers the requested initiative, contribution, rationale, execution and outcome coherently.",
+        "evidence": [
+          "I coordinated service and finance leads to reduce invoice delays without interrupting payments. We chose a staged process change over a full platform replacement to protect payment continuity within a six-week window. I owned the rollout decision and agreed checkpoints with both teams. We mapped handoffs, tested one queue and expanded only after reconciliation passed. Late invoices fell from 18% to 6% over the next quarter, freeing working capital while maintaining on-time supplier payments."
+        ],
+        "material_finding": false,
+        "finding_id": "competency.assignment_alignment",
+        "weight": 15,
+        "weighted_contribution": 15,
+        "improvement_opportunity": 0
+      },
+      {
+        "id": "impact",
+        "rating": 4,
+        "justification": "The reduction from 18% to 6% is contextualized and linked to working capital and payment continuity.",
+        "evidence": [
+          "Late invoices fell from 18% to 6% over the next quarter, freeing working capital while maintaining on-time supplier payments."
+        ],
+        "material_finding": false,
+        "finding_id": "competency.impact",
+        "weight": 25,
+        "weighted_contribution": 20,
+        "improvement_opportunity": 5
+      },
+      {
+        "id": "ownership",
+        "rating": 5,
+        "justification": "Ownership of the rollout decision and coordination across two teams establish consequential accountability.",
+        "evidence": [
+          "I coordinated service and finance leads to reduce invoice delays without interrupting payments",
+          "I owned the rollout decision and agreed checkpoints with both teams"
+        ],
+        "material_finding": false,
+        "finding_id": "competency.ownership",
+        "weight": 15,
+        "weighted_contribution": 15,
+        "improvement_opportunity": 0
+      },
+      {
+        "id": "strategic_judgment",
+        "rating": 5,
+        "justification": "The staged choice balances payment continuity, timing and process improvement.",
+        "evidence": [
+          "We chose a staged process change over a full platform replacement to protect payment continuity within a six-week window"
+        ],
+        "material_finding": false,
+        "finding_id": "competency.strategic_judgment",
+        "weight": 25,
+        "weighted_contribution": 25,
+        "improvement_opportunity": 0
+      },
+      {
+        "id": "execution",
+        "rating": 4,
+        "justification": "Handoff mapping, a queue test and reconciliation gates address implementation dependencies.",
+        "evidence": [
+          "We mapped handoffs, tested one queue and expanded only after reconciliation passed"
+        ],
+        "material_finding": false,
+        "finding_id": "competency.execution",
+        "weight": 10,
+        "weighted_contribution": 8,
+        "improvement_opportunity": 2
+      },
+      {
+        "id": "communication",
+        "rating": 5,
+        "justification": "The response connects decisions, actions and results with little reader effort.",
+        "evidence": [
+          "I coordinated service and finance leads to reduce invoice delays without interrupting payments. We chose a staged process change over a full platform replacement to protect payment continuity within a six-week window. I owned the rollout decision and agreed checkpoints with both teams. We mapped handoffs, tested one queue and expanded only after reconciliation passed. Late invoices fell from 18% to 6% over the next quarter, freeing working capital while maintaining on-time supplier payments."
+        ],
+        "material_finding": false,
+        "finding_id": "competency.communication",
+        "weight": 10,
+        "weighted_contribution": 10,
+        "improvement_opportunity": 0
+      }
+    ],
+    "caps": []
+  },
+  "C": {
+    "current_structure": "car",
+    "recommended_structure": "car",
+    "structural_change_warranted": false,
+    "rationale": "The challenge, actions and result are connected clearly; retaining CAR preserves that clarity.",
+    "material_finding": false,
+    "finding_id": "narrative.structure"
+  },
+  "D": {
+    "summary_sentences": [
+      "The submission communicates accountable leadership, a reasoned trade-off and a contextualized achieved outcome."
+    ],
+    "recommendations": [],
+    "no_improvement_reason": "No material improvement is warranted for this assignment.",
+    "withheld_guidance": []
+  }
+}

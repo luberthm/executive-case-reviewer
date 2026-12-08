@@ -1,0 +1,4 @@
+interface:
+  display_name: "Executive Case Study Reviewer"
+  short_description: "Evidence-based case review in English and Spanish"
+  default_prompt: "Use $executive-case-reviewer to assess this assignment and original submission."

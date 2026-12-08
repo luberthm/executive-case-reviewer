@@ -1,0 +1,206 @@
+{
+  "status": "ok",
+  "schema_version": "1.0.0",
+  "context_id": "ae7ed5f064f80c3c6b41cfc4da69ba9959b88d8564848941828811f7438ef340",
+  "language": "es",
+  "language_basis": {
+    "submission": "es",
+    "assignment": "es"
+  },
+  "A": {
+    "status": "pass",
+    "counts": {
+      "characters": 606,
+      "words": 95
+    },
+    "requirements": [
+      {
+        "id": "contribution",
+        "status": "pass",
+        "justification": "La respuesta identifica explícitamente la coordinación personal y la responsabilidad de la decisión.",
+        "evidence": [
+          "Coordiné a los responsables de servicio y finanzas para reducir los retrasos de facturación sin interrumpir los pagos. Elegimos un cambio gradual del proceso en lugar de reemplazar toda la plataforma para proteger la continuidad de los pagos dentro de un plazo de seis semanas. Asumí la decisión del despliegue y acordé puntos de control con ambos equipos. Mapeamos los traspasos, probamos una cola y ampliamos solo después de superar la conciliación. Las facturas atrasadas bajaron del 18% al 6% durante el trimestre siguiente, liberando capital de trabajo y manteniendo los pagos puntuales a proveedores."
+        ],
+        "finding_id": "compliance.contribution",
+        "description": "Identifique su contribución",
+        "essential": true,
+        "method": "model_assisted",
+        "actual": null,
+        "limit": null
+      },
+      {
+        "id": "length",
+        "status": "pass",
+        "justification": "El recuento debe ser menor o igual al límite.",
+        "evidence": [],
+        "finding_id": "compliance.length",
+        "description": "Máximo 150 palabras",
+        "essential": false,
+        "method": "deterministic",
+        "actual": 95,
+        "limit": 150
+      },
+      {
+        "id": "initiative",
+        "status": "pass",
+        "justification": "El elemento solicitado se comunica en la respuesta citada.",
+        "evidence": [
+          "Coordiné a los responsables de servicio y finanzas para reducir los retrasos de facturación sin interrumpir los pagos. Elegimos un cambio gradual del proceso en lugar de reemplazar toda la plataforma para proteger la continuidad de los pagos dentro de un plazo de seis semanas. Asumí la decisión del despliegue y acordé puntos de control con ambos equipos. Mapeamos los traspasos, probamos una cola y ampliamos solo después de superar la conciliación. Las facturas atrasadas bajaron del 18% al 6% durante el trimestre siguiente, liberando capital de trabajo y manteniendo los pagos puntuales a proveedores."
+        ],
+        "finding_id": "compliance.initiative",
+        "description": "una iniciativa",
+        "essential": false,
+        "method": "model_assisted",
+        "actual": null,
+        "limit": null
+      },
+      {
+        "id": "rationale",
+        "status": "pass",
+        "justification": "El elemento solicitado se comunica en la respuesta citada.",
+        "evidence": [
+          "Coordiné a los responsables de servicio y finanzas para reducir los retrasos de facturación sin interrumpir los pagos. Elegimos un cambio gradual del proceso en lugar de reemplazar toda la plataforma para proteger la continuidad de los pagos dentro de un plazo de seis semanas. Asumí la decisión del despliegue y acordé puntos de control con ambos equipos. Mapeamos los traspasos, probamos una cola y ampliamos solo después de superar la conciliación. Las facturas atrasadas bajaron del 18% al 6% durante el trimestre siguiente, liberando capital de trabajo y manteniendo los pagos puntuales a proveedores."
+        ],
+        "finding_id": "compliance.rationale",
+        "description": "el razonamiento de la decisión",
+        "essential": false,
+        "method": "model_assisted",
+        "actual": null,
+        "limit": null
+      },
+      {
+        "id": "execution",
+        "status": "pass",
+        "justification": "El elemento solicitado se comunica en la respuesta citada.",
+        "evidence": [
+          "Coordiné a los responsables de servicio y finanzas para reducir los retrasos de facturación sin interrumpir los pagos. Elegimos un cambio gradual del proceso en lugar de reemplazar toda la plataforma para proteger la continuidad de los pagos dentro de un plazo de seis semanas. Asumí la decisión del despliegue y acordé puntos de control con ambos equipos. Mapeamos los traspasos, probamos una cola y ampliamos solo después de superar la conciliación. Las facturas atrasadas bajaron del 18% al 6% durante el trimestre siguiente, liberando capital de trabajo y manteniendo los pagos puntuales a proveedores."
+        ],
+        "finding_id": "compliance.execution",
+        "description": "la ejecución",
+        "essential": false,
+        "method": "model_assisted",
+        "actual": null,
+        "limit": null
+      },
+      {
+        "id": "outcome",
+        "status": "pass",
+        "justification": "El elemento solicitado se comunica en la respuesta citada.",
+        "evidence": [
+          "Coordiné a los responsables de servicio y finanzas para reducir los retrasos de facturación sin interrumpir los pagos. Elegimos un cambio gradual del proceso en lugar de reemplazar toda la plataforma para proteger la continuidad de los pagos dentro de un plazo de seis semanas. Asumí la decisión del despliegue y acordé puntos de control con ambos equipos. Mapeamos los traspasos, probamos una cola y ampliamos solo después de superar la conciliación. Las facturas atrasadas bajaron del 18% al 6% durante el trimestre siguiente, liberando capital de trabajo y manteniendo los pagos puntuales a proveedores."
+        ],
+        "finding_id": "compliance.outcome",
+        "description": "el resultado logrado",
+        "essential": false,
+        "method": "model_assisted",
+        "actual": null,
+        "limit": null
+      }
+    ],
+    "missing_requirements": []
+  },
+  "B": {
+    "rubric_version": "1.0.0",
+    "rubric_sha256": "2fcb192e3f180d4496761e3f0d38b96978a568ca3eeff710e11ab461d3fc2267",
+    "overall_score": 93,
+    "interpretation": "exceptional",
+    "criteria": [
+      {
+        "id": "assignment_alignment",
+        "rating": 5,
+        "justification": "La respuesta conecta la iniciativa, la contribución, el razonamiento, la ejecución y el resultado solicitados.",
+        "evidence": [
+          "Coordiné a los responsables de servicio y finanzas para reducir los retrasos de facturación sin interrumpir los pagos. Elegimos un cambio gradual del proceso en lugar de reemplazar toda la plataforma para proteger la continuidad de los pagos dentro de un plazo de seis semanas. Asumí la decisión del despliegue y acordé puntos de control con ambos equipos. Mapeamos los traspasos, probamos una cola y ampliamos solo después de superar la conciliación. Las facturas atrasadas bajaron del 18% al 6% durante el trimestre siguiente, liberando capital de trabajo y manteniendo los pagos puntuales a proveedores."
+        ],
+        "material_finding": false,
+        "finding_id": "competency.assignment_alignment",
+        "weight": 15,
+        "weighted_contribution": 15,
+        "improvement_opportunity": 0
+      },
+      {
+        "id": "impact",
+        "rating": 4,
+        "justification": "La reducción del 18% al 6% tiene contexto y se vincula al capital de trabajo y a la continuidad de pagos.",
+        "evidence": [
+          "Las facturas atrasadas bajaron del 18% al 6% durante el trimestre siguiente, liberando capital de trabajo y manteniendo los pagos puntuales a proveedores."
+        ],
+        "material_finding": false,
+        "finding_id": "competency.impact",
+        "weight": 25,
+        "weighted_contribution": 20,
+        "improvement_opportunity": 5
+      },
+      {
+        "id": "ownership",
+        "rating": 5,
+        "justification": "La responsabilidad de la decisión de despliegue y la coordinación de dos equipos establecen una contribución sustancial.",
+        "evidence": [
+          "Coordiné a los responsables de servicio y finanzas para reducir los retrasos de facturación sin interrumpir los pagos",
+          "Asumí la decisión del despliegue y acordé puntos de control con ambos equipos"
+        ],
+        "material_finding": false,
+        "finding_id": "competency.ownership",
+        "weight": 15,
+        "weighted_contribution": 15,
+        "improvement_opportunity": 0
+      },
+      {
+        "id": "strategic_judgment",
+        "rating": 5,
+        "justification": "La elección gradual equilibra la continuidad de pagos, el plazo y la mejora del proceso.",
+        "evidence": [
+          "Elegimos un cambio gradual del proceso en lugar de reemplazar toda la plataforma para proteger la continuidad de los pagos dentro de un plazo de seis semanas"
+        ],
+        "material_finding": false,
+        "finding_id": "competency.strategic_judgment",
+        "weight": 25,
+        "weighted_contribution": 25,
+        "improvement_opportunity": 0
+      },
+      {
+        "id": "execution",
+        "rating": 4,
+        "justification": "El mapeo de traspasos, la prueba de una cola y las condiciones de conciliación abordan dependencias de ejecución.",
+        "evidence": [
+          "Mapeamos los traspasos, probamos una cola y ampliamos solo después de superar la conciliación"
+        ],
+        "material_finding": false,
+        "finding_id": "competency.execution",
+        "weight": 10,
+        "weighted_contribution": 8,
+        "improvement_opportunity": 2
+      },
+      {
+        "id": "communication",
+        "rating": 5,
+        "justification": "La respuesta conecta decisiones, acciones y resultados con poco esfuerzo de lectura.",
+        "evidence": [
+          "Coordiné a los responsables de servicio y finanzas para reducir los retrasos de facturación sin interrumpir los pagos. Elegimos un cambio gradual del proceso en lugar de reemplazar toda la plataforma para proteger la continuidad de los pagos dentro de un plazo de seis semanas. Asumí la decisión del despliegue y acordé puntos de control con ambos equipos. Mapeamos los traspasos, probamos una cola y ampliamos solo después de superar la conciliación. Las facturas atrasadas bajaron del 18% al 6% durante el trimestre siguiente, liberando capital de trabajo y manteniendo los pagos puntuales a proveedores."
+        ],
+        "material_finding": false,
+        "finding_id": "competency.communication",
+        "weight": 10,
+        "weighted_contribution": 10,
+        "improvement_opportunity": 0
+      }
+    ],
+    "caps": []
+  },
+  "C": {
+    "current_structure": "car",
+    "recommended_structure": "car",
+    "structural_change_warranted": false,
+    "rationale": "El desafío, las acciones y el resultado están conectados con claridad; mantener CAR conserva esa claridad.",
+    "material_finding": false,
+    "finding_id": "narrative.structure"
+  },
+  "D": {
+    "summary_sentences": [
+      "La respuesta comunica liderazgo responsable, una decisión razonada entre objetivos en tensión y un resultado logrado con contexto."
+    ],
+    "recommendations": [],
+    "no_improvement_reason": "No se justifica una mejora material para esta consigna.",
+    "withheld_guidance": []
+  }
+}
